@@ -1,0 +1,13 @@
+## Interface: 11509, 38002, 50504, 120007, 120105, 16001
+## Title: RestedXP Guides - Optimizer
+## Notes: Auto-skips RXP guide steps for quests you skipped or can no longer get, and shows how many quests you missed
+## Author: local
+## Version: 1.2.0
+## Category: Quests
+## Dependencies: RXPGuides
+## OptionalDeps: Questie
+## SavedVariables: RXPOptimizerDB
+
+Core.lua
+UI.lua
+Options.lua
